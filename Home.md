@@ -1,4 +1,4 @@
-## CI/CD FAQ
+# CI/CD FAQ
 
 - [Deploy](Deploy)
 - [Fetch Logs](Fetch-Logs)
@@ -6,7 +6,7 @@
 - [Update Instance Type](Update-Instance-Type)
 
 
-## Automated Operations
+# Automated Operations
 
 |           | Deploy | Fetch Logs | RDS Whitelist IP | Update Instance Type |
 | --------- | ------ | ---------- | ---------------- | -------------------- |
@@ -16,7 +16,7 @@
 | Wordpress | ✅     | ✅         | 🏭              | ⏳                   |
 
 
-| Legends          | Symbols |
+| Status           | Legend  |
 | ---------------- | ------- |
 | Pending          | ⏳     |
 | Staging only     | 🚧     |
