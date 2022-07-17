@@ -6,7 +6,7 @@
 
 3. Select the `fetch_logs` action
 
-![](https://user-images.githubusercontent.com/8456165/179380162-31244656-7a0d-4d77-85f0-4f71c4150c8d.png)
+![](https://user-images.githubusercontent.com/8456165/179380290-42fd5f28-f3d5-4f74-8d03-e134d4ef23a5.png)
 
 4. Click on `Run workflow`
 
