@@ -1,7 +1,7 @@
 Welcome to the deploy_actions wiki!
 
 - [Deploy](Deploy)
-- fetch_logs
+- [Fetch Logs](Fetch-Logs)
 - rds_whitelist_ip
 - update_instance_type
 
