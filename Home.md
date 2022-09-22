@@ -4,6 +4,9 @@
 - [Fetch Logs](Fetch-Logs)
 - [RDS Whitelist IP](RDS-Whitelist-IP)
 - [Update Instance Type](Update-Instance-Type)
+- Rotate AWS Access Keys
+  - Actions
+  - S3
 
 
 # Automated Operations
@@ -15,6 +18,10 @@
 | CRM       | ✅     | ✅         | 🚫              | ⏳                   |
 | Wordpress | ✅     | ✅         | 🏭              | ⏳                   |
 
+| Rotate AWS Access Keys |    | 
+|------------------------|----|
+| Actions                | ✅ |
+| S3                     | ⏳ |
 
 | Status           | Legend  |
 | ---------------- | ------- |
