@@ -2,7 +2,7 @@
 
 - [Deploy](Deploy)
 - [Fetch Logs](Fetch-Logs)
-- [RDS Whitelist IP - WP Production](RDS Whitelist IP - WP Production)
+- [RDS Whitelist IP WP Production](RDS-Whitelist-IP-WP-Production)
 - [Update Instance Type](Update-Instance-Type)
 - Rotate AWS Access Keys
   - Actions
