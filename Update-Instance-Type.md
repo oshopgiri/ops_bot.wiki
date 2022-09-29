@@ -14,6 +14,5 @@
 
 5. Select the `environment`, the `new instance type` and click on `Run workflow`
     - the `branch` is not relevant for this workflow
-    - supported instance types: `t3.nano`, `t3.micro` & `t3.small`
 
 ![](https://user-images.githubusercontent.com/8456165/179380632-5b10ae47-a654-4804-b29d-2cfc3dac95a8.png)
