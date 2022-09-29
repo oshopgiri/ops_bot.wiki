@@ -5,7 +5,7 @@
 - [RDS Whitelist IP WP Production](RDS-Whitelist-IP-(WP-Production))
 - [Update Instance Type](Update-Instance-Type)
 - Rotate AWS Access Keys
-  - Actions
+  - Actions - Scheduled: every Sunday 00:00 UTC
   - S3
 
 
